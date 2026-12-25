@@ -30,13 +30,13 @@
 
 ## Controls
 
-| | |
-|:--|:--|
-| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrows | run, steer the tray |
-| <kbd>Space</kbd> | jump, hold to glide |
-| Mouse | look around |
-| <kbd>R</kbd> | start again |
-| <kbd>F</kbd> <kbd>M</kbd> <kbd>Q</kbd> | full screen, sound, picture quality |
+<table>
+  <tr><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrows</td><td>run, steer the tray</td></tr>
+  <tr><td><kbd>Space</kbd></td><td>jump, hold to glide</td></tr>
+  <tr><td>Mouse</td><td>look around</td></tr>
+  <tr><td><kbd>R</kbd></td><td>start again</td></tr>
+  <tr><td><kbd>F</kbd> <kbd>M</kbd> <kbd>Q</kbd></td><td>full screen, sound, picture quality</td></tr>
+</table>
 
 Made for a computer. Nothing to install, about 9 MB to load.
 
