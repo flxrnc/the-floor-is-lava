@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Floor Is Lava</title>
+<meta name="description" content="A small browser game: cross the living room without touching the floor, then ride a tray down the stairs.">
+<meta name="theme-color" content="#120706">
+<link rel="canonical" href="https://flxrnc.github.io/the-floor-is-lava/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://flxrnc.github.io/the-floor-is-lava/">
+<meta property="og:title" content="The Floor Is Lava">
+<meta property="og:description" content="Cross the living room without touching the floor. A robot needs 15.42 seconds. Your turn.">
+<meta property="og:image" content="https://flxrnc.github.io/the-floor-is-lava/cover.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Floor Is Lava">
+<meta name="twitter:description" content="Cross the living room without touching the floor. A robot needs 15.42 seconds. Your turn.">
+<meta name="twitter:image" content="https://flxrnc.github.io/the-floor-is-lava/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23180806'/%3E%3Cpath d='M0 23q5-6 10-2t11-3 11 2v5q0 7-7 7H7q-7 0-7-7z' fill='%23ff5a14'/%3E%3Cpath d='M9 15h14l-2 5H11z' fill='%23e8c48a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<canvas id="view"></canvas>
+<div id="heat"></div>
+
+<div id="hud">
+  <div class="time"><b id="time">0.00</b></div>
+  <div id="hint"></div>
+  <div id="note"></div>
+</div>
+
+<section id="title" class="screen">
+  <h1>The floor<br>is lava</h1>
+  <div class="panel">
+    <div id="load"><div id="bar"><i></i></div><span id="loadtext">Loading</span></div>
+    <button id="play" class="main">Play</button>
+    <p class="keys"><kbd>W A S D</kbd> run <kbd>Space</kbd> jump, hold to glide <kbd>Mouse</kbd> look</p>
+  </div>
+</section>
+
+<section id="pause" class="screen">
+  <h2>Paused</h2>
+  <div class="panel">
+    <button id="resume" class="main">Continue</button>
+    <button id="again2">Start again</button>
+    <div class="row"><button id="q"></button><button id="snd"></button></div>
+  </div>
+</section>
+
+<section id="win" class="screen">
+  <h2>You made it</h2>
+  <div class="panel">
+    <div class="result"><b id="wtime"></b><span id="wbest"></span></div>
+    <p class="small" id="wtries"></p>
+    <button id="again" class="main">Play again</button>
+    <button id="copy">Copy result</button>
+  </div>
+</section>
+
+<noscript>This game needs JavaScript and WebGL 2.</noscript>
+<script type="module" src="game.js"></script>
+</body>
+</html>
